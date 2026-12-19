@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — My Ledger - Expense &amp; Budget</title>
+  <meta
+    name="description"
+    content="Privacy Policy for My Ledger - Expense & Budget (com.code13studios.myledger) by Code13 Studios — offline expense tracker with Google AdMob ads and In-App Purchases."
+  />
+  <link rel="icon" type="image/png" href="../assets/logo/c13-logo.png" />
+  <style>
+    :root {
+      --bg: #f4f7f9;
+      --surface: #ffffff;
+      --surface-alt: #eef3f6;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #e6f6f4;
+      --indigo: #4f46e5;
+      --warning-bg: #fffbeb;
+      --warning-border: #f59e0b;
+      --warning-text: #92400e;
+      --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #243247;
+        --accent: #2dd4bf;
+        --accent-soft: #0c3534;
+        --indigo: #818cf8;
+        --warning-bg: #2e1b06;
+        --warning-border: #d97706;
+        --warning-text: #fde68a;
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .wrapper {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+
+    .top-nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 0 16px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s ease;
+    }
+
+    .top-nav-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #0d5c63 0%, #0f766e 52%, #4f46e5 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    header.hero h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    header.hero p.subtitle {
+      margin: 0 0 20px;
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 650px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+    }
+
+    .meta-item {
+      background: rgba(15, 23, 42, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      font-size: 14px;
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0 4px;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .callout.warning {
+      background: var(--warning-bg);
+      border-left-color: var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .toc-title {
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .toc {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 6px 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    section h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      line-height: 1.3;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    section h3 {
+      margin: 18px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li strong, p strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 6px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 520px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    a {
+      color: var(--indigo);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box p {
+      margin-bottom: 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      .wrapper {
+        padding: 16px 12px 48px;
+      }
+
+      header.hero {
+        padding: 26px 20px;
+        border-radius: 18px;
+      }
+
+      header.hero h1 {
+        font-size: 26px;
+      }
+
+      .card {
+        padding: 20px 18px;
+        border-radius: 16px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .top-nav-bar {
+        display: none;
+      }
+      header.hero {
+        background: #0f766e !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="top-nav-bar">
+      <a href="../index.html" class="top-nav-link">← Back to Code 13 Studios</a>
+      <a href="index.html" class="top-nav-link">All Privacy Policies →</a>
+    </div>
+
+    <header class="hero">
+      <div class="badge">Privacy Policy</div>
+      <h1>My Ledger</h1>
+      <p class="subtitle">
+        This Privacy Policy explains how <strong>Code13 Studios</strong> handles information in the
+        <strong>My Ledger</strong> mobile application, including locally stored financial records,
+        user-initiated JSON backups, <strong>Google AdMob</strong> advertising, and
+        <strong>In-App Purchases</strong>.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Application</span>
+          <span class="meta-value">My Ledger (v1.0.0)</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Package / Bundle ID</span>
+          <span class="meta-value">com.code13studios.myledger</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">Code13 Studios</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Last Updated</span>
+          <span class="meta-value">December 19, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="card">
+      <p class="toc-title">Quick Navigation</p>
+      <ul class="toc">
+        <li><a href="#intro">1. Overview</a></li>
+        <li><a href="#local-data">2. Local Data Stored on Your Device</a></li>
+        <li><a href="#not-collected">3. Data We Do Not Collect</a></li>
+        <li><a href="#backup">4. JSON Backup &amp; Restore</a></li>
+        <li><a href="#admob">5. Advertising (Google AdMob)</a></li>
+        <li><a href="#iap">6. In-App Purchases &amp; Billing</a></li>
+        <li><a href="#permissions">7. Device Permissions</a></li>
+        <li><a href="#retention">8. Data Retention, Deletion &amp; Reset</a></li>
+        <li><a href="#security">9. Security</a></li>
+        <li><a href="#children">10. Children’s Privacy</a></li>
+        <li><a href="#rights">11. Your Privacy Rights</a></li>
+        <li><a href="#third-party">12. Third-Party Services &amp; Links</a></li>
+        <li><a href="#changes">13. Changes to This Policy</a></li>
+        <li><a href="#contact">14. Contact Us</a></li>
+      </ul>
+    </div>
+
+    <section class="card" id="intro">
+      <h2><span class="sec-num">1</span> Overview</h2>
+      <p>
+        <strong>My Ledger</strong> is an offline-first personal expense, account, and budget tracking
+        application published by <strong>Code13 Studios</strong> (<code>com.code13studios.myledger</code>).
+        You do <strong>not</strong> need to create an account, sign in, or provide an email address
+        to use the app.
+      </p>
+      <p>
+        All financial records you enter are stored <strong>locally on your device</strong> in an
+        offline SQLite database and are <strong>not</strong> uploaded to any server operated by
+        Code13 Studios. However, to support ongoing development, the app integrates (or is designed
+        to integrate) <strong>Google AdMob</strong> for advertising and <strong>Google Play Billing /
+        Apple App Store In-App Purchases</strong> for optional paid features (such as ad removal or
+        premium upgrades). Those third-party services process limited technical data as described below.
+      </p>
+      <div class="callout">
+        <strong>Summary at a glance:</strong> Your transactions, accounts, budgets, categories,
+        profile name, and notes stay on your phone. Code13 Studios never reads your bank messages,
+        collects your email, or sells your personal expense records.
+      </div>
+    </section>
+
+    <section class="card" id="local-data">
+      <h2><span class="sec-num">2</span> Local Data Stored on Your Device</h2>
+      <p>
+        To provide core app functionality, My Ledger stores the following data strictly on your
+        device inside a local SQLite database (<code>expense_tracker.db</code>):
+      </p>
+      <ul>
+        <li>
+          <strong>Profile Preferences:</strong> Display name (entered during first-time setup or
+          edited in <em>Settings &rarr; Profile</em>), selected profile icon, selected currency
+          (from 197 supported countries/currencies), light/dark theme mode, and onboarding
+          completion status.
+        </li>
+        <li>
+          <strong>Accounts (Wallets):</strong> Account names you create (e.g., Cash, UPI, Bank, Card),
+          account types, colors, icons, and opening balances. The app starts with a default
+          <em>Cash</em> account with a balance of 0.
+        </li>
+        <li>
+          <strong>Transactions:</strong> Transaction type (Expense, Income, or Transfer), amount,
+          selected category, source account, optional destination account (for transfers), optional
+          notes, date, and creation timestamp.
+        </li>
+        <li>
+          <strong>Manual UPI App Tag (Optional):</strong> If you record a transaction under a UPI
+          account, you may manually select a label such as <em>GPay</em>, <em>PhonePe</em>,
+          <em>Paytm</em>, <em>BHIM</em>, or <em>Other</em>. This is strictly a text tag for your
+          own reference—My Ledger does <strong>not</strong> connect to any UPI app or bank.
+        </li>
+        <li>
+          <strong>Categories &amp; Budgets:</strong> Default and custom expense/income categories
+          (name, type, icon, color) as well as any monthly overall budget and per-category budget
+          limits you set.
+        </li>
+      </ul>
+      <p>
+        This local database also powers all charts and reports inside the app (spending breakdown
+        donut chart, monthly/yearly totals, filters, and daily summaries), which are calculated
+        entirely offline on your device.
+      </p>
+    </section>
+
+    <section class="card" id="not-collected">
+      <h2><span class="sec-num">3</span> Data We Do Not Collect</h2>
+      <p>Code13 Studios does <strong>not</strong> request, collect, or access any of the following:</p>
+      <ul>
+        <li>Email addresses, phone numbers, passwords, or account login credentials</li>
+        <li>Bank account numbers, debit/credit card numbers, CVVs, or UPI PINs</li>
+        <li>SMS messages, OTPs, call logs, or notification contents</li>
+        <li>Contacts, photos/media gallery, camera, or microphone</li>
+        <li>Precise GPS location</li>
+        <li>Copies of your personal expense ledger on Code13 Studios servers</li>
+      </ul>
+    </section>
+
+    <section class="card" id="backup">
+      <h2><span class="sec-num">4</span> JSON Backup &amp; Restore</h2>
+      <p>
+        My Ledger includes an optional, user-initiated <strong>Data &amp; Backup</strong> feature:
+      </p>
+      <ul>
+        <li>
+          <strong>Export Backup (.json):</strong> When you tap <em>Export JSON Backup</em>, the app
+          creates a temporary JSON file (such as <code>MyLedger_Backup_YYYY-MM-DD.json</code>) in
+          the app’s cache directory containing your accounts, categories, transactions, budgets, and
+          settings, and opens your device’s system Share Sheet so you can save or send it wherever
+          you choose.
+        </li>
+        <li>
+          <strong>Import / Restore Backup (.json):</strong> When you tap <em>Import JSON Backup</em>,
+          the app opens your device’s system file picker so you can select a previously exported
+          JSON file. The file is read locally on your device, validated, previewed, and—only after
+          your confirmation—restored into your local SQLite database.
+        </li>
+      </ul>
+      <div class="callout warning">
+        <strong>Important note on exported backups:</strong> Exported <code>.json</code> backup
+        files are plain, unencrypted text files stored where you choose to save or share them. If
+        you upload a backup to a third-party service (such as Google Drive, email, or messaging
+        apps), that copy is governed by the privacy policy and security practices of that service.
+      </div>
+    </section>
+
+    <section class="card" id="admob">
+      <h2><span class="sec-num">5</span> Advertising (Google AdMob)</h2>
+      <p>
+        My Ledger displays (or will display) advertisements provided by <strong>Google AdMob</strong>
+        (Google LLC). To serve ads, measure ad performance, limit frequency, and prevent fraud or
+        abuse, the Google Mobile Ads SDK may automatically collect and transmit certain technical
+        data directly to Google, including:
+      </p>
+      <ul>
+        <li>
+          <strong>Advertising Identifiers:</strong> Such as the Android Advertising ID (AAID) or
+          Apple Identifier for Advertisers (IDFA), depending on your device settings and consent.
+        </li>
+        <li>
+          <strong>IP Address &amp; Approximate Location:</strong> Derived from your IP address (e.g.,
+          country/city level) for ad relevance, fraud prevention, and regional legal compliance.
+        </li>
+        <li>
+          <strong>Device &amp; App Information:</strong> Device brand/model, operating system
+          version, screen size, app version, language, and network connection type.
+        </li>
+        <li>
+          <strong>Ad Interaction &amp; Diagnostic Data:</strong> Ad impressions, taps/clicks, load
+          latency, crash/error diagnostics related to ad rendering.
+        </li>
+      </ul>
+      <p>
+        Your personal ledger contents (transaction amounts, notes, account balances, or category
+        names) are <strong>never</strong> shared with AdMob or advertisers.
+      </p>
+      <h3>Personalized Ads &amp; Opt-Out Controls</h3>
+      <ul>
+        <li>
+          <strong>Consent (EEA, UK &amp; Applicable Regions):</strong> Where required by law,
+          you will be presented with a consent choice before personalized ads are shown, allowing
+          you to accept or opt for non-personalized/limited ads.
+        </li>
+        <li>
+          <strong>Android Controls:</strong> You can reset or delete your Advertising ID and opt
+          out of ad personalization anytime via <em>Settings &rarr; Google &rarr; Ads</em> (path may
+          vary by Android version/manufacturer).
+        </li>
+        <li>
+          <strong>iOS Controls:</strong> Where available, you can manage tracking permissions under
+          <em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>.
+        </li>
+      </ul>
+      <p>
+        For details on how Google uses information from apps that use Google services, visit
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+          policies.google.com/technologies/partner-sites
+        </a>.
+      </p>
+    </section>
+
+    <section class="card" id="iap">
+      <h2><span class="sec-num">6</span> In-App Purchases &amp; Billing</h2>
+      <p>
+        My Ledger may offer optional paid upgrades, one-time purchases, or subscriptions (such as
+        removing ads or unlocking extra features) via <strong>In-App Purchases</strong>.
+      </p>
+      <ul>
+        <li>
+          <strong>Payment Processing:</strong> All payments are processed directly and securely by
+          the <strong>Google Play Store</strong> (on Android) or <strong>Apple App Store</strong>
+          (on iOS). Code13 Studios does <strong>not</strong> receive, process, or store your payment
+          card details, bank account numbers, or UPI credentials.
+        </li>
+        <li>
+          <strong>Purchase Verification &amp; Entitlements:</strong> To unlock purchased features,
+          restore prior purchases on a device, and prevent unauthorized access, the app (and any
+          billing SDK used) may process non-sensitive purchase metadata such as product ID, order
+          status, receipt/purchase token, and renewal/expiration state (for subscriptions).
+        </li>
+        <li>
+          <strong>Refunds &amp; Subscriptions:</strong> Billing, renewals, cancellations, and
+          refund requests are governed directly by Google Play or Apple App Store terms and can be
+          managed from your app store account settings.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2><span class="sec-num">7</span> Device Permissions</h2>
+      <p>My Ledger requests or declares only permissions needed for its features and SDKs:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code></td>
+              <td>Used to load/serve Google AdMob ads and communicate with Google Play Billing / App Store for In-App Purchases. Your expense database is not uploaded.</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code><br /><small>(Added when AdMob SDK is included)</small></td>
+              <td>Allows Google AdMob to access the resettable Advertising ID on Android 13+ for ad delivery, measurement, and fraud prevention (subject to your ad settings and consent).</td>
+            </tr>
+            <tr>
+              <td><code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code><br /><small>(Android 12 &amp; below, <code>maxSdkVersion="32"</code>)</small></td>
+              <td>Enables exporting and importing user-selected <code>.json</code> backup files. On Android 13+, the system file picker is used without broad storage access.</td>
+            </tr>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Provides subtle haptic feedback when tapping keys on the transaction calculator keypad and saving entries.</td>
+            </tr>
+            <tr>
+              <td><code>SYSTEM_ALERT_WINDOW</code></td>
+              <td>Included by the React Native / Expo base template for development overlay support. It is <strong>not</strong> used in production to monitor, draw over, or capture content from other apps.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="retention">
+      <h2><span class="sec-num">8</span> Data Retention, Deletion &amp; Reset</h2>
+      <p>You have full control over all data stored locally by My Ledger:</p>
+      <ul>
+        <li>
+          <strong>Edit or Delete Individual Items:</strong> You can edit or delete any transaction,
+          budget, custom category, or non-default account directly inside the app.
+        </li>
+        <li>
+          <strong>Clear All Transactions:</strong> Go to <em>Settings &rarr; Data &amp; Backup &rarr;
+          Clear All Transactions</em> to erase transaction history while keeping accounts, budgets,
+          and preferences.
+        </li>
+        <li>
+          <strong>Complete Fresh Reset:</strong> Go to <em>Settings &rarr; Data &amp; Backup &rarr;
+          Reset App (Fresh Start)</em> to erase all transactions, accounts, custom categories,
+          budgets, profile name, currency, and settings and return the app to its initial state.
+        </li>
+        <li>
+          <strong>Uninstall / OS Clear Storage:</strong> Clearing app storage in Android settings
+          or uninstalling My Ledger permanently removes its local database. Note that Android’s
+          built-in OS backup (<code>allowBackup="true"</code>) may retain an encrypted app-data
+          copy in your personal Google account if device backup is enabled on your phone; you can
+          manage or delete that copy in your Google account / Android Backup settings.
+        </li>
+        <li>
+          <strong>Exported JSON Files:</strong> Any <code>.json</code> backup files you saved or
+          shared outside the app must be deleted manually from their saved location.
+        </li>
+        <li>
+          <strong>Third-Party Data:</strong> Data processed by Google AdMob or Google Play / Apple
+          for advertising and billing is retained according to Google’s and Apple’s respective
+          privacy policies and legal obligations.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="security">
+      <h2><span class="sec-num">9</span> Security</h2>
+      <p>
+        Because your financial entries remain strictly offline on your device inside the app’s
+        sandboxed SQLite database, the risk of remote database exposure is minimized. Any network
+        requests performed by Google AdMob or Google Play Billing / App Store use encrypted
+        connections (HTTPS/TLS).
+      </p>
+      <p>
+        No method of storage or electronic transmission is 100% immune to risk. We recommend keeping
+        your device operating system updated, protecting your phone with a screen lock, and storing
+        exported <code>.json</code> backup files in a secure location.
+      </p>
+    </section>
+
+    <section class="card" id="children">
+      <h2><span class="sec-num">10</span> Children’s Privacy</h2>
+      <p>
+        My Ledger is intended for a general audience and is <strong>not</strong> directed at
+        children under the age of 13 (or the minimum digital consent age applicable in your
+        country). Code13 Studios does not knowingly collect personal information from children. If
+        you believe a child has submitted personal data through an integrated third-party service
+        or by contacting us, please contact us so we can assist promptly.
+      </p>
+    </section>
+
+    <section class="card" id="rights">
+      <h2><span class="sec-num">11</span> Your Privacy Rights</h2>
+      <p>
+        Depending on your location (including under the <strong>EU/UK GDPR</strong>,
+        <strong>India DPDP Act</strong>, and <strong>US state privacy laws such as CCPA/CPRA</strong>),
+        you may have rights regarding your personal data:
+      </p>
+      <ul>
+        <li>
+          <strong>Access &amp; Portability:</strong> View and export all of your in-app data
+          anytime as a <code>.json</code> file via <em>Settings &rarr; Data &amp; Backup</em>.
+        </li>
+        <li>
+          <strong>Correction &amp; Deletion:</strong> Edit or permanently erase your local data
+          anytime via the app’s edit/delete actions or <em>Reset App (Fresh Start)</em>.
+        </li>
+        <li>
+          <strong>Withdraw Consent / Opt Out of Personalized Ads:</strong> Adjust your consent
+          choices (when prompted) or reset/disable personalized advertising through your device’s
+          Privacy / Ads settings.
+        </li>
+        <li>
+          <strong>Third-Party Requests:</strong> For personal data collected independently by
+          Google (AdMob / Play Billing) or Apple (App Store), you can exercise your rights directly
+          through your Google or Apple privacy dashboards.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="third-party">
+      <h2><span class="sec-num">12</span> Third-Party Services &amp; Links</h2>
+      <p>
+        When ads and in-app purchases are active, the app interacts with third-party platforms
+        governed by their own privacy policies:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Privacy Policy:</strong>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/privacy
+          </a>
+        </li>
+        <li>
+          <strong>Google Advertising &amp; AdMob Information:</strong>
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/technologies/ads
+          </a>
+        </li>
+        <li>
+          <strong>Google Play Terms of Service:</strong>
+          <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">
+            https://play.google.com/about/play-terms/
+          </a>
+        </li>
+        <li>
+          <strong>Apple Privacy Policy (if using iOS):</strong>
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">
+            https://www.apple.com/legal/privacy/
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="changes">
+      <h2><span class="sec-num">13</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time—for example, when adding new features,
+        integrating AdMob or In-App Purchases, or updating legal disclosures. Any updates will be
+        posted on this page with an updated <strong>Last Updated</strong> date at the top. We
+        encourage you to review this Privacy Policy periodically.
+      </p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2><span class="sec-num">14</span> Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or
+        <strong>My Ledger</strong>, please contact us:
+      </p>
+      <div class="contact-box">
+        <p><strong>Developer / Studio:</strong> Code13 Studios</p>
+        <p><strong>App Name:</strong> My Ledger (<code>com.code13studios.myledger</code>)</p>
+        <p>
+          <strong>Support Email:</strong>
+          <a href="mailto:contact.pratap13mondal@gmail.com">contact.pratap13mondal@gmail.com</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Code13 Studios. All rights reserved. &bull; Privacy Policy for My Ledger
+    </footer>
+  </div>
+</body>
+</html>

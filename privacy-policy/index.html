@@ -92,6 +92,13 @@
                 <small>Minimalist maze & logic puzzle</small>
               </div>
             </a>
+            <a href="my-ledger.html" class="privacy-menu-item" role="menuitem">
+              <img src="../assets/apps/my-ledger.svg" alt="My Ledger - Expense & Budget" class="menu-item-app-icon" width="32" height="32">
+              <div class="menu-item-text">
+                <strong>My Ledger - Expense & Budget</strong>
+                <small>Offline expense tracker & budgets</small>
+              </div>
+            </a>
             <div class="privacy-menu-footer">
               <a href="index.html" class="privacy-menu-view-all">Open Full Privacy Center →</a>
             </div>
@@ -327,6 +334,10 @@
               <img src="../assets/apps/arrow-escape.svg" alt="" class="privacy-tab-icon" width="20" height="20">
               <span>Arrow Escape</span>
             </button>
+            <button type="button" class="privacy-tab-btn" data-tab="my-ledger" role="tab" aria-selected="false">
+              <img src="../assets/apps/my-ledger.svg" alt="" class="privacy-tab-icon" width="20" height="20">
+              <span>My Ledger</span>
+            </button>
           </div>
         </div>
 
@@ -386,6 +397,8 @@
                 <li><strong>Next Hair Cut</strong> (Package: <code>com.nexthaircut.app</code>) — Men's salon appointment booking & queue manager.</li>
                 <li><strong>Abacus : Mental Math</strong> (Package: <code>com.pratap.abacusmentalmath</code>) — Mental arithmetic training & virtual abacus.</li>
                 <li><strong>Offline Arena</strong> (Package: <code>com.code13studios.offlinearena</code>) — 100% offline casual puzzles & arcade games.</li>
+                <li><strong>Arrow Escape : Find The Way</strong> (Package: <code>com.code13studios.arrowescapefindtheway</code>) — Offline minimalist arrow maze & logic puzzle game.</li>
+                <li><strong>My Ledger - Expense &amp; Budget</strong> (Package: <code>com.code13studios.myledger</code>) — Offline-first personal expense, wallet, and budget tracker.</li>
               </ul>
             </div>
 
@@ -977,6 +990,96 @@
                 <span>View Full Standalone Policy Document →</span>
               </a>
               <a href="../section/app-details.html?app=arrow-escape" class="btn-open-playstore" style="padding: 10px 18px;">
+                <span>View App Details</span>
+              </a>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- ====================================================================
+             7. Tab Section: My Ledger - Expense & Budget
+             ==================================================================== -->
+        <article class="privacy-app-section" id="my-ledger" role="tabpanel">
+          <div class="privacy-policy-card">
+
+            <div class="privacy-card-header">
+              <div class="privacy-app-identity">
+                <img src="../assets/apps/my-ledger.svg" alt="My Ledger - Expense & Budget" class="privacy-app-avatar">
+                <div class="privacy-app-titles">
+                  <h2>My Ledger - Expense &amp; Budget — Privacy Policy</h2>
+                  <span class="privacy-app-pkg">Package: com.code13studios.myledger</span>
+                </div>
+              </div>
+              <div class="privacy-header-right">
+                <span class="badge badge-finance">Finance</span>
+                <a href="my-ledger.html" class="btn-open-playstore">
+                  <span>Full Policy</span>
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Quick Summary Box -->
+            <div class="privacy-summary-box">
+              <div class="privacy-summary-title">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                <span>My Ledger Privacy Matrix</span>
+              </div>
+              <div class="privacy-summary-grid">
+                <div class="summary-grid-item">
+                  <span class="summary-label">Financial &amp; Ledger Data</span>
+                  <span class="summary-val highlight-safe">100% Local SQLite on Device</span>
+                </div>
+                <div class="summary-grid-item">
+                  <span class="summary-label">Bank / SMS / UPI Access</span>
+                  <span class="summary-val highlight-safe">ZERO (Never Accessed)</span>
+                </div>
+                <div class="summary-grid-item">
+                  <span class="summary-label">Advertising &amp; Billing</span>
+                  <span class="summary-val highlight-safe">Google AdMob &amp; Store IAP</span>
+                </div>
+                <div class="summary-grid-item">
+                  <span class="summary-label">User Controls</span>
+                  <span class="summary-val highlight-safe">JSON Backup &amp; Fresh Reset</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Content Blocks -->
+            <div class="privacy-content-block">
+              <h3>1. Offline-First Finance Tracking &amp; Local Storage</h3>
+              <p><strong>My Ledger - Expense &amp; Budget</strong> operates locally on your device using an offline SQLite database (<code>expense_tracker.db</code>) without requiring account creation, email login, or cloud sync.</p>
+              <div class="privacy-callout-card">
+                <span class="privacy-callout-icon">🔐</span>
+                <div class="privacy-callout-body">
+                  <strong>No Bank, SMS, or Sensitive Access</strong>
+                  <p>Code 13 Studios does NOT collect your bank account numbers, card details, UPI PINs, SMS messages, OTPs, contacts, or copies of your personal expense ledger on any external server.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="privacy-content-block">
+              <h3>2. User-Initiated JSON Backup &amp; Restore</h3>
+              <p>You can export your accounts, categories, transactions, budgets, and currency settings anytime to a local <code>.json</code> file via your device's system Share Sheet or restore a backup via the system file picker. Exported JSON files are plain files managed directly by you.</p>
+            </div>
+
+            <div class="privacy-content-block">
+              <h3>3. Google AdMob &amp; In-App Purchases</h3>
+              <p>My Ledger integrates (or supports) <strong>Google AdMob</strong> for advertising and <strong>Google Play Billing / Apple App Store In-App Purchases</strong> for optional upgrades. Those SDKs may process device identifiers (AAID/IDFA), IP-derived approximate location, diagnostics, and purchase verification tokens under Google and Apple privacy policies. Your personal transaction amounts, notes, and balances are never shared with advertisers.</p>
+            </div>
+
+            <div class="privacy-content-block">
+              <h3>4. Complete Deletion &amp; Reset Control</h3>
+              <p>You can erase transactions or perform a full factory reset anytime via <em>Settings → Data &amp; Backup → Reset App (Fresh Start)</em>, or permanently remove all stored data by uninstalling the app.</p>
+            </div>
+
+            <!-- Bottom Cross Link -->
+            <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--color-border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+              <a href="my-ledger.html" class="btn-privacy-contact" style="display: inline-flex; align-items: center; gap: 8px;">
+                <span>View Full Standalone Policy Document →</span>
+              </a>
+              <a href="../section/app-details.html?app=my-ledger" class="btn-open-playstore" style="padding: 10px 18px;">
                 <span>View App Details</span>
               </a>
             </div>

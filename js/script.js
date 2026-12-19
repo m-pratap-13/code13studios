@@ -380,6 +380,74 @@ const appsData = [
       }
     ],
     screenshots: []
+  },
+  {
+    id: "my-ledger",
+    name: "My Ledger - Expense & Budget",
+    category: "Finance",
+    categoryClass: "badge-finance",
+    status: "coming-soon",
+    statusLabel: "Coming Soon",
+    tagline: "Simple, Fast & Private Offline Personal Finance Tracker",
+    developer: "Pratap Mondal",
+    storeName: "Code 13 Studios",
+    packageName: "com.code13studios.myledger",
+    totalDownloads: "Coming Soon",
+    downloadsLabel: "Release Status",
+    downloadsTrend: "v1.0.0 • Initial Release",
+    activeDevices: "Offline SQLite",
+    devicesLabel: "Storage Architecture",
+    devicesTrend: "On-Device Private DB",
+    activeUsers: "Global Support",
+    usersLabel: "197+ Currencies",
+    usersTrend: "Light & Dark Themes",
+    rating: "Upcoming",
+    ratingLabel: "Data Safety",
+    ratingTrend: "Zero Sign-in / 100% Private",
+    contentRating: "Everyone (3+)",
+    crashRate: "Target: 99.9% Crash-Free",
+    anrRate: "Target: Ultra Low (0.00%)",
+    conversionRate: "Upcoming on Google Play",
+    kpis: [],
+    description: "My Ledger - Expense & Budget is a fast, offline-first personal finance, account, and budget tracker designed for everyday money management. Organize multiple wallets (Cash, UPI, Bank, and Card), log income, expenses, and account transfers with an intuitive calculator keypad, control monthly overall and category budgets, explore visual charts and spending reports, and export or restore your ledger anytime via local JSON backups — with zero sign-in or cloud dependency.",
+    shortDescription: "Track daily expenses, manage wallets & budgets, and analyze spending 100% offline.",
+    icon: "assets/apps/my-ledger.png",
+    playStore: "https://play.google.com/store/apps/details?id=com.code13studios.myledger",
+    features: [
+      "Multiple Wallets (Cash, UPI, Bank & Card)",
+      "Monthly & Category Budget Control",
+      "Visual Donut, Line & 6-Month Bar Charts",
+      "197 Country Currencies & Dark/Light Mode",
+      "Offline SQLite Storage + JSON Backup & Restore",
+      "Zero Account Sign-in & Complete Financial Privacy"
+    ],
+    detailedFeatures: [
+      {
+        title: "Multi-Account & Wallet Management",
+        desc: "Track Cash, UPI (with optional GPay, PhonePe, Paytm & BHIM tags), Bank, and Card accounts with live opening and current balances plus seamless transfers."
+      },
+      {
+        title: "Smart Monthly & Category Budgets",
+        desc: "Set an overall monthly spending cap along with per-category limits across 15 default and unlimited custom categories to stay on top of your goals."
+      },
+      {
+        title: "Visual Spending Analytics & Reports",
+        desc: "Analyze spending habits with interactive category donut charts, period filters (Today, Week, Month, Year), daily summaries, and 6-month income vs. expense trends."
+      },
+      {
+        title: "User-Initiated JSON Backup & Restore",
+        desc: "Export your complete ledger to portable .json backup files and restore with schema validation and preview confirmation whenever you switch devices."
+      },
+      {
+        title: "197 Currencies & Adaptive UI",
+        desc: "Select from 197 global country currencies with localized formatting, customizable profile avatars, haptic keypad feedback, and crisp Light & Dark modes."
+      },
+      {
+        title: "100% Offline SQLite & Zero Tracking",
+        desc: "Every transaction, balance, and note stays inside your device's local SQLite database. Never asks for bank credentials, SMS access, or account login."
+      }
+    ],
+    screenshots: []
   }
 ];
 
@@ -546,8 +614,12 @@ function setupAppFilters() {
 
   filterBtns.forEach(btn => {
     btn.addEventListener("click", () => {
-      filterBtns.forEach(b => b.classList.remove("active"));
+      filterBtns.forEach(b => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
       btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
       const category = btn.getAttribute("data-filter");
       renderAllApps(category);
     });
@@ -1032,6 +1104,8 @@ function updateHomeJourneyStats() {
   let totalNumericUsers = 0;
 
   appsData.forEach(app => {
+    if (app.status !== "live") return;
+
     // Total Downloads
     if (app.totalDownloads) {
       const cleanDownloads = app.totalDownloads.replace("+", "").trim().toLowerCase();

@@ -1224,6 +1224,12 @@ ul, ol {
   border: 1px solid #99F6E4;
 }
 
+.app-card-category.badge-finance {
+  background-color: var(--badge-green-bg);
+  color: var(--badge-green-text);
+  border: 1px solid #A7F3D0;
+}
+
 /* Card Meta Badges Row */
 .app-card-meta-row {
   display: flex;
@@ -1888,6 +1894,30 @@ ul, ol {
   background-color: var(--badge-blue-bg);
   color: var(--badge-blue-text);
   border: 1px solid #D6E8FF;
+}
+
+.app-detail-badge.badge-lifestyle-purple {
+  background-color: var(--badge-purple-bg);
+  color: var(--badge-purple-text);
+  border: 1px solid #E9D5FF;
+}
+
+.app-detail-badge.badge-games {
+  background-color: var(--badge-teal-bg);
+  color: var(--badge-teal-text);
+  border: 1px solid #99F6E4;
+}
+
+.app-detail-badge.badge-finance {
+  background-color: var(--badge-green-bg);
+  color: var(--badge-green-text);
+  border: 1px solid #A7F3D0;
+}
+
+.badge.badge-finance {
+  background-color: var(--badge-green-bg);
+  color: var(--badge-green-text);
+  border: 1px solid #A7F3D0;
 }
 
 .app-detail-rating {
