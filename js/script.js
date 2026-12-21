@@ -382,8 +382,8 @@ const appsData = [
     screenshots: []
   },
   {
-    id: "my-ledger",
-    name: "My Ledger - Expense & Budget",
+    id: "my-income",
+    name: "My Income - Expense & Budget",
     category: "Finance",
     categoryClass: "badge-finance",
     status: "coming-soon",
@@ -391,7 +391,7 @@ const appsData = [
     tagline: "Simple, Fast & Private Offline Personal Finance Tracker",
     developer: "Pratap Mondal",
     storeName: "Code 13 Studios",
-    packageName: "com.code13studios.myledger",
+    packageName: "com.code13studios.myincome",
     totalDownloads: "Coming Soon",
     downloadsLabel: "Release Status",
     downloadsTrend: "v1.0.0 • Initial Release",
@@ -409,10 +409,10 @@ const appsData = [
     anrRate: "Target: Ultra Low (0.00%)",
     conversionRate: "Upcoming on Google Play",
     kpis: [],
-    description: "My Ledger - Expense & Budget is a fast, offline-first personal finance, account, and budget tracker designed for everyday money management. Organize multiple wallets (Cash, UPI, Bank, and Card), log income, expenses, and account transfers with an intuitive calculator keypad, control monthly overall and category budgets, explore visual charts and spending reports, and export or restore your ledger anytime via local JSON backups — with zero sign-in or cloud dependency.",
+    description: "My Income - Expense & Budget is a fast, offline-first personal finance, account, and budget tracker designed for everyday money management. Organize multiple wallets (Cash, UPI, Bank, and Card), log income, expenses, and account transfers with an intuitive calculator keypad, control monthly overall and category budgets, explore visual charts and spending reports, and export or restore your ledger anytime via local JSON backups — with zero sign-in or cloud dependency.",
     shortDescription: "Track daily expenses, manage wallets & budgets, and analyze spending 100% offline.",
-    icon: "assets/apps/my-ledger.png",
-    playStore: "https://play.google.com/store/apps/details?id=com.code13studios.myledger",
+    icon: "assets/apps/my-income.png",
+    playStore: "https://play.google.com/store/apps/details?id=com.code13studios.myincome",
     features: [
       "Multiple Wallets (Cash, UPI, Bank & Card)",
       "Monthly & Category Budget Control",
