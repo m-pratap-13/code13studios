@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — My Tuition Fees</title>
+  <meta name="description" content="Terms and Conditions for My Tuition Fees (com.pratap.mytuitionfees), developed by Pratap Mondal (Code13Studios). Covers account rules, Free & Pro plans, Coin Wallet, ads, backup responsibility, and liability." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --primary: #00286d;
+      --primary-light: #1e4b9a;
+      --primary-soft: #eff6ff;
+      --accent: #0ea5e9;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --warning-bg: #fffbeb;
+      --warning-text: #92400e;
+      --warning-border: #fde68a;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #60a5fa;
+        --primary-light: #93c5fd;
+        --primary-soft: #172554;
+        --accent: #38bdf8;
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #263244;
+        --warning-bg: #451a03;
+        --warning-text: #fde68a;
+        --warning-border: #78350f;
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #00286d 0%, #0d3b8c 55%, #124ea8 100%);
+      color: #ffffff;
+      padding: 48px 20px 44px;
+      border-bottom: 4px solid #38bdf8;
+    }
+
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #e0f2fe;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.55rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1rem;
+      max-width: 720px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.88rem;
+      color: #e0f2fe;
+    }
+
+    .meta-strip strong {
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: -22px auto 60px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 30px;
+      margin-bottom: 20px;
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+      columns: 2;
+      column-gap: 28px;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+      font-size: 0.93rem;
+      break-inside: avoid;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      scroll-margin-top: 20px;
+    }
+
+    h2.section-title {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--text);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary-soft);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    h2.section-title .num {
+      color: var(--primary);
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+
+    .callout-info {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      color: var(--text);
+    }
+
+    .callout-warn {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      border-left: 4px solid #f59e0b;
+      color: var(--warning-text);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      color: var(--text);
+    }
+
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      padding: 8px 4px 0;
+    }
+
+    @media (max-width: 680px) {
+      .hero {
+        padding: 36px 16px 38px;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+
+      .toc ol {
+        columns: 1;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .hero {
+        background: #00286d !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 24px 20px;
+      }
+
+      .container {
+        margin: 12px auto;
+        max-width: 100%;
+      }
+
+      .card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">Legal Document • Terms &amp; Conditions</span>
+      <h1>Terms &amp; Conditions</h1>
+      <p>
+        These Terms &amp; Conditions govern your download, access, and use of the <strong>My Tuition Fees</strong> Android application, accounts, virtual Coin Wallet, advertisements, and optional Pro subscription services.
+      </p>
+      <div class="meta-strip">
+        <span><strong>App:</strong> My Tuition Fees</span>
+        <span><strong>Package ID:</strong> com.pratap.mytuitionfees</span>
+        <span><strong>Developer:</strong> Pratap Mondal (Code13Studios)</span>
+        <span><strong>Effective Date:</strong> December 31, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <p>
+        Welcome to <strong>My Tuition Fees</strong> (<code>com.pratap.mytuitionfees</code>), owned and operated by <strong>Pratap Mondal</strong> under <strong>Code13Studios</strong> ("we", "us", or "our"). Please read these Terms &amp; Conditions ("Terms") carefully alongside our <a href="./my-tuition-fees.html">Privacy Policy</a> before using the app.
+      </p>
+      <div class="callout callout-info">
+        By creating an account, accessing, or using My Tuition Fees, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please stop using and uninstall the application.
+      </div>
+    </div>
+
+    <nav class="card toc" aria-label="Table of Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#acceptance">Acceptance &amp; Eligibility</a></li>
+        <li><a href="#intended-use">Intended Use &amp; License</a></li>
+        <li><a href="#accounts">Accounts &amp; Security</a></li>
+        <li><a href="#plans">Free Plan &amp; Pro Subscription</a></li>
+        <li><a href="#coins">Virtual Coin Wallet &amp; Ads</a></li>
+        <li><a href="#payments">Purchases, Renewals &amp; Refunds</a></li>
+        <li><a href="#data-responsibility">Data Accuracy &amp; Backup Responsibility</a></li>
+        <li><a href="#acceptable-use">Acceptable Use &amp; Restrictions</a></li>
+        <li><a href="#third-party">Third-Party Services &amp; Links</a></li>
+        <li><a href="#intellectual-property">Intellectual Property</a></li>
+        <li><a href="#termination">Termination &amp; Account Deletion</a></li>
+        <li><a href="#disclaimers">Disclaimers &amp; Limitation of Liability</a></li>
+        <li><a href="#indemnification">Indemnification</a></li>
+        <li><a href="#governing-law">Changes &amp; Governing Law</a></li>
+        <li><a href="#contact">Contact Information</a></li>
+      </ol>
+    </nav>
+
+    <section id="acceptance" class="card">
+      <h2 class="section-title"><span class="num">1.</span> Acceptance &amp; Eligibility</h2>
+      <p>
+        By using My Tuition Fees, you confirm that you are at least <strong>18 years old</strong> (or the age of legal majority in your jurisdiction) and are legally capable of entering into a binding agreement. If you use the app on behalf of a coaching center, tuition academy, or organization, you represent that you are authorized to bind that organization to these Terms.
+      </p>
+    </section>
+
+    <section id="intended-use" class="card">
+      <h2 class="section-title"><span class="num">2.</span> Intended Use &amp; License</h2>
+      <p>
+        My Tuition Fees is designed for private tutors, teachers, and coaching center operators to manage batches, students, schedules, attendance, homework, exams, fee collection, receipts, and reminders.
+      </p>
+      <p>
+        Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the application on Android devices that you own or control for your personal or business tuition management purposes.
+      </p>
+    </section>
+
+    <section id="accounts" class="card">
+      <h2 class="section-title"><span class="num">3.</span> Accounts &amp; Security</h2>
+      <ul>
+        <li>You may create an account using your email address and password (with email verification) or through <strong>Google Sign-In</strong>.</li>
+        <li>You agree to provide accurate and up-to-date information and to keep your login credentials confidential.</li>
+        <li>You are responsible for all activity occurring under your account. If you suspect unauthorized access, please reset your password immediately or contact us.</li>
+        <li>We reserve the right to suspend or restrict accounts involved in fraudulent activity, abuse, or violation of these Terms.</li>
+      </ul>
+    </section>
+
+    <section id="plans" class="card">
+      <h2 class="section-title"><span class="num">4.</span> Free Plan &amp; Pro Subscription</h2>
+      <p>My Tuition Fees offers a Free tier and an optional Pro subscription plan:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Free Plan</th>
+              <th>Active Pro Subscription</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Offline SQLite Management</td>
+              <td>Included (subject to starter limits displayed in app)</td>
+              <td>Included (unlimited batches &amp; students)</td>
+            </tr>
+            <tr>
+              <td>Virtual Coin Wallet &amp; Actions</td>
+              <td>Required beyond free starter limits / actions (as shown in app)</td>
+              <td>Removed completely</td>
+            </tr>
+            <tr>
+              <td>Banner &amp; Rewarded Ads</td>
+              <td>Shown (can pause with Ad-Free Pass)</td>
+              <td>Removed completely</td>
+            </tr>
+            <tr>
+              <td>Cloud Backup, Auto Sync &amp; Restore</td>
+              <td>Not included</td>
+              <td>Enabled for core tuition records via Supabase</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        <strong>Pro Plan Expiry:</strong> When a Pro subscription expires, cloud backup, auto sync, and cloud restore turn off automatically, and your account reverts to Free plan rules. Your last backup date remains visible, and prior synced cloud data remains stored in your account until you renew Pro or delete your account.
+      </p>
+      <p>
+        We reserve the right to modify plan features, starter limits, coin costs, or subscription offerings in future updates, with updated details clearly displayed inside the app.
+      </p>
+    </section>
+
+    <section id="coins" class="card">
+      <h2 class="section-title"><span class="num">5.</span> Virtual Coin Wallet &amp; Ads</h2>
+      <ul>
+        <li>
+          <strong>No Cash Value:</strong> Virtual coins inside My Tuition Fees are strictly in-app utility credits. They have <strong>no monetary or cash value</strong>, cannot be redeemed for real money, and cannot be transferred, sold, or traded between accounts.
+        </li>
+        <li>
+          <strong>Earning Coins:</strong> Free users may earn coins through welcome bonuses, daily check-in streaks, activity milestones, optional rewarded video ads (via Google AdMob), or coin packs (when billing is enabled). Coins from rewarded ads are credited only after the ad completes and the ad network confirms the reward event.
+        </li>
+        <li>
+          <strong>Ad Availability:</strong> Advertisements (banner and optional rewarded video ads) are supplied by Google AdMob. Ad availability, loading times, and content are controlled by the ad network; we do not guarantee uninterrupted ad fill.
+        </li>
+        <li>
+          <strong>Fair Use:</strong> Using emulators, bots, ad blockers, modified app builds (APKs), or artificial methods to manipulate coin balances, streaks, or ad rewards is strictly prohibited and may result in forfeiture of coins or account suspension.
+        </li>
+      </ul>
+    </section>
+
+    <section id="payments" class="card">
+      <h2 class="section-title"><span class="num">6.</span> Purchases, Renewals &amp; Refunds</h2>
+      <p>
+        Paid Pro subscriptions or coin packs, when enabled and available for purchase in your region, are processed through the designated app store or payment gateway displayed at checkout.
+      </p>
+      <ul>
+        <li>Prices, applicable taxes, and billing durations are displayed clearly before you confirm any purchase.</li>
+        <li>Payment credentials (such as card, UPI, or bank details) are handled securely by the payment provider; we do not store your payment instrument details.</li>
+        <li>Refund requests, disputes, or subscription cancellations are governed by the refund and cancellation policies of the payment platform or app store through which the transaction was made, as well as applicable consumer protection laws.</li>
+        <li>Virtual coins or digital subscriptions already delivered/activated are generally non-refundable once consumed, except where required by law.</li>
+      </ul>
+    </section>
+
+    <section id="data-responsibility" class="card">
+      <h2 class="section-title"><span class="num">7.</span> Data Accuracy &amp; Backup Responsibility</h2>
+      <div class="callout callout-warn">
+        <strong>Important Backup Notice:</strong> My Tuition Fees is offline-first. Uninstalling the app, clearing app storage, losing your device, or factory-resetting your phone <strong>without an active Pro cloud backup or a saved manual backup</strong> can permanently delete your local tuition records.
+      </div>
+      <ul>
+        <li>You are solely responsible for verifying the accuracy of student details, attendance entries, fee calculations, receipts, exam marks, and tax/accounting compliance for your teaching business.</li>
+        <li>Always verify your <em>Last Backup</em> date (for Pro accounts) or maintain your own backup exports before switching devices, resetting your phone, or clearing app data.</li>
+        <li>Homework assignments and classroom exam entries are stored locally on your device in SQLite (and included in manual JSON backups); please export backups regularly if you wish to preserve copies off-device.</li>
+        <li>My Tuition Fees is a record-keeping assistant and does not serve as certified accounting, legal, or tax software.</li>
+      </ul>
+    </section>
+
+    <section id="acceptable-use" class="card">
+      <h2 class="section-title"><span class="num">8.</span> Acceptable Use &amp; Restrictions</h2>
+      <p>You agree <strong>not</strong> to:</p>
+      <ul>
+        <li>Use the app for any unlawful, fraudulent, abusive, or deceptive purpose.</li>
+        <li>Enter or share personal information of students, parents, or guardians without proper authorization or consent where required by law.</li>
+        <li>Reverse engineer, decompile, disassemble, tamper with, redistribute, or create modified/pirated copies of the app.</li>
+        <li>Attempt to bypass authentication, Row Level Security (RLS), subscription checks, coin wallet limits, or advertising controls.</li>
+        <li>Interfere with, overload, or disrupt our backend servers, APIs, or cloud infrastructure.</li>
+        <li>Use automated scripts or bots to interact with the app, generate fake traffic, or click ads fraudulently.</li>
+      </ul>
+    </section>
+
+    <section id="third-party" class="card">
+      <h2 class="section-title"><span class="num">9.</span> Third-Party Services &amp; Links</h2>
+      <p>
+        My Tuition Fees relies on third-party services such as <strong>Supabase</strong> (authentication and cloud backup), <strong>Google Sign-In</strong>, and <strong>Google AdMob</strong>, and may include links to external websites or apps (such as Google Play Store, WhatsApp, Instagram, or LinkedIn). We do not control and are not responsible for the availability, content, outages, or policies of third-party services or websites.
+      </p>
+    </section>
+
+    <section id="intellectual-property" class="card">
+      <h2 class="section-title"><span class="num">10.</span> Intellectual Property</h2>
+      <p>
+        The My Tuition Fees application — including its software code, visual design, logos, icons, graphics, branding, text, and features — is owned by <strong>Pratap Mondal (Code13Studios)</strong> and protected by applicable copyright, trademark, and intellectual property laws. You may not copy, resell, sublicense, or use our brand assets without prior written permission.
+      </p>
+      <p>
+        You retain full ownership of the tuition, student, batch, attendance, and payment records that you enter into the app.
+      </p>
+    </section>
+
+    <section id="termination" class="card">
+      <h2 class="section-title"><span class="num">11.</span> Termination &amp; Account Deletion</h2>
+      <ul>
+        <li><strong>By You:</strong> You may stop using the app or permanently delete your cloud account at any time from <em>More → MyAccount → Delete Account</em>. Deletion permanently removes your cloud account and synced cloud data and cannot be undone.</li>
+        <li><strong>Local Data:</strong> Deleting your cloud account does not automatically erase local records stored on your device; clear app data or uninstall the app to remove local records.</li>
+        <li><strong>By Us:</strong> We may suspend or terminate access if you materially breach these Terms, abuse the service, or pose a security or legal risk.</li>
+      </ul>
+    </section>
+
+    <section id="disclaimers" class="card">
+      <h2 class="section-title"><span class="num">12.</span> Disclaimers &amp; Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, My Tuition Fees is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied — including implied warranties of merchantability, fitness for a particular purpose, accuracy, uninterrupted availability, or error-free operation.
+      </p>
+      <p>
+        To the maximum extent permitted by law, <strong>Pratap Mondal (Code13Studios)</strong> shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, loss of tuition/student data, device failure, cloud sync interruption, missed notifications, or reliance on calculated reports arising from your use of or inability to use the app.
+      </p>
+      <p>
+        Where liability cannot be excluded by law, our total cumulative liability arising out of or relating to the app shall not exceed the amount (if any) you actually paid to us for the app's paid services during the twelve (12) months immediately preceding the claim.
+      </p>
+    </section>
+
+    <section id="indemnification" class="card">
+      <h2 class="section-title"><span class="num">13.</span> Indemnification</h2>
+      <p>
+        You agree to indemnify and hold harmless Pratap Mondal (Code13Studios) from and against any claims, losses, liabilities, damages, or expenses (including reasonable legal fees) arising out of your misuse of My Tuition Fees, your violation of these Terms, your failure to obtain required consent for student/guardian data you store or share, or your infringement of any third-party right.
+      </p>
+    </section>
+
+    <section id="governing-law" class="card">
+      <h2 class="section-title"><span class="num">14.</span> Changes &amp; Governing Law</h2>
+      <p>
+        We may revise these Terms from time to time to reflect app updates, new features, pricing changes, or legal requirements. Updated Terms will be posted on this page with a revised <strong>Effective Date</strong>. Continuing to use My Tuition Fees after updates take effect means you accept the revised Terms.
+      </p>
+      <p>
+        These Terms are governed by and construed in accordance with the laws of <strong>India</strong>, without regard to conflict-of-law principles. Any disputes arising under these Terms shall be subject to the competent courts in India, without limiting any mandatory consumer rights you may have under applicable local law.
+      </p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2 class="section-title"><span class="num">15.</span> Contact Information</h2>
+      <p>If you have any questions about these Terms &amp; Conditions or need support, please reach out:</p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> Pratap Mondal (Code13Studios)</p>
+        <p><strong>Application:</strong> My Tuition Fees (<code>com.pratap.mytuitionfees</code>)</p>
+        <p><strong>Email:</strong> <a href="mailto:contact.pratap13mondal@gmail.com">contact.pratap13mondal@gmail.com</a></p>
+        <p><strong>Google Play Listing:</strong> <a href="https://play.google.com/store/apps/details?id=com.pratap.mytuitionfees" target="_blank" rel="noopener noreferrer">My Tuition Fees on Google Play</a></p>
+        <p><strong>In-App Support:</strong> <em>More → Support &amp; Info → Feedback</em></p>
+      </div>
+    </section>
+
+    <footer class="footer-nav">
+      <span>&copy; 2026 Pratap Mondal • Code13Studios. All rights reserved.</span>
+      <span><a href="./my-tuition-fees.html">Privacy Policy</a> &bull; <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></span>
+    </footer>
+  </main>
+</body>
+</html>

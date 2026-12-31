@@ -2071,6 +2071,11 @@ ul, ol {
   transform: translateY(-1px);
 }
 
+.btn-privacy-detail[hidden],
+.btn-specs-privacy[hidden] {
+  display: none;
+}
+
 /* App Metrics Grid */
 .app-metrics-grid {
   display: grid;
@@ -2493,6 +2498,9 @@ ul, ol {
 .specs-footer-action {
   border-top: 1px solid #EEF4FB;
   padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .btn-specs-privacy {
@@ -3442,6 +3450,7 @@ ul, ol {
 .privacy-header-right {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 12px;
 }
 

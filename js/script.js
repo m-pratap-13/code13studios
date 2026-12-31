@@ -56,6 +56,8 @@ const appsData = [
     shortDescription: "Manage your tuition fees, students, batches and more — all in one place.",
     icon: "assets/apps/my-tuition-fees.png",
     playStore: "https://play.google.com/store/apps/details?id=com.pratap.mytuitionfees",
+    termsUrl: "my-tuition-fees-terms-and-conditions.html",
+    dataSafety: "Offline SQLite • Optional Pro Cloud Backup",
     features: [
       "Student Management",
       "Batch & Class Management",
@@ -499,6 +501,17 @@ function resolvePrivacyUrl(appId) {
   return `privacy-policy/${file}`;
 }
 
+function resolveTermsUrl(termsFile) {
+  const path = window.location.pathname.toLowerCase();
+  if (path.includes("/privacy-policy/") || path.includes("/privacy%20policy/")) {
+    return termsFile;
+  }
+  if (path.includes("/section/")) {
+    return `../privacy-policy/${termsFile}`;
+  }
+  return `privacy-policy/${termsFile}`;
+}
+
 // ==========================================================================
 // 2. Render App Cards
 // ==========================================================================
@@ -658,6 +671,7 @@ function populateAppDetails() {
   const pkgNameEl = document.getElementById("detail-pkg-name");
   const playBtnEl = document.getElementById("detail-play-btn");
   const privacyBtnEl = document.getElementById("detail-privacy-btn");
+  const termsBtnEl = document.getElementById("detail-terms-btn");
 
   if (iconEl) {
     iconEl.src = resolveAssetUrl(app.icon);
@@ -706,6 +720,15 @@ function populateAppDetails() {
 
   if (privacyBtnEl) {
     privacyBtnEl.href = resolvePrivacyUrl(app.id);
+  }
+
+  if (termsBtnEl) {
+    if (app.termsUrl) {
+      termsBtnEl.href = resolveTermsUrl(app.termsUrl);
+      termsBtnEl.hidden = false;
+    } else {
+      termsBtnEl.hidden = true;
+    }
   }
 
   // Handle Hero Rating / Status Badge
@@ -850,8 +873,23 @@ function populateAppDetails() {
   const specConversion = document.getElementById("spec-conversion-rate");
   if (specConversion) specConversion.textContent = app.conversionRate || "43.9% Average";
 
+  const specDataSafety = document.getElementById("spec-data-safety");
+  if (specDataSafety) {
+    specDataSafety.textContent = app.dataSafety || "100% Offline / No 3rd Party Sharing";
+  }
+
   const specPrivacyLink = document.getElementById("spec-privacy-link");
   if (specPrivacyLink) specPrivacyLink.href = resolvePrivacyUrl(app.id);
+
+  const specTermsLink = document.getElementById("spec-terms-link");
+  if (specTermsLink) {
+    if (app.termsUrl) {
+      specTermsLink.href = resolveTermsUrl(app.termsUrl);
+      specTermsLink.hidden = false;
+    } else {
+      specTermsLink.hidden = true;
+    }
+  }
 }
 
 // ==========================================================================

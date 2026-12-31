@@ -61,7 +61,16 @@
               <img src="../assets/apps/my-tuition-fees.svg" alt="My Tuition Fees" class="menu-item-app-icon" width="32" height="32">
               <div class="menu-item-text">
                 <strong>My Tuition Fees</strong>
-                <small>Student records & offline storage</small>
+                <small>SQLite, cloud backup, ads & deletion</small>
+              </div>
+            </a>
+            <a href="my-tuition-fees-terms-and-conditions.html" class="privacy-menu-item" role="menuitem">
+              <span class="menu-item-icon-wrap shield-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </span>
+              <div class="menu-item-text">
+                <strong>My Tuition Fees — Terms</strong>
+                <small>Terms & conditions</small>
               </div>
             </a>
             <a href="next-hair-cut.html" class="privacy-menu-item" role="menuitem">
@@ -393,7 +402,7 @@
               <h3>2. Applications Covered by this Policy</h3>
               <p>This privacy center covers all active applications published by Code 13 Studios on Google Play Store:</p>
               <ul>
-                <li><strong>My Tuition Fees</strong> (Package: <code>com.pratap.mytuitionfees</code>) — Offline student fee and batch management tool.</li>
+                <li><strong>My Tuition Fees</strong> (Package: <code>com.pratap.mytuitionfees</code>) — Offline-first student fee, batch, and attendance tracker with optional Pro cloud backup (Supabase), Google Sign-In, and Google AdMob ads on the Free plan.</li>
                 <li><strong>Next Hair Cut</strong> (Package: <code>com.nexthaircut.app</code>) — Men's salon appointment booking & queue manager.</li>
                 <li><strong>Abacus : Mental Math</strong> (Package: <code>com.pratap.abacusmentalmath</code>) — Mental arithmetic training & virtual abacus.</li>
                 <li><strong>Offline Arena</strong> (Package: <code>com.code13studios.offlinearena</code>) — 100% offline casual puzzles & arcade games.</li>
@@ -458,11 +467,14 @@
                 <img src="../assets/apps/my-tuition-fees.svg" alt="My Tuition Fees" class="privacy-app-avatar">
                 <div class="privacy-app-titles">
                   <h2>My Tuition Fees — Privacy Policy</h2>
-                  <span class="privacy-app-pkg">Package: com.pratap.mytuitionfees</span>
+                  <span class="privacy-app-pkg">Package: com.pratap.mytuitionfees • Effective: December 31, 2026</span>
                 </div>
               </div>
               <div class="privacy-header-right">
                 <span class="badge badge-education">Education</span>
+                <a href="my-tuition-fees-terms-and-conditions.html" class="btn-open-playstore">
+                  <span>Terms &amp; Conditions</span>
+                </a>
                 <a href="https://play.google.com/store/apps/details?id=com.pratap.mytuitionfees" target="_blank" rel="noopener noreferrer" class="btn-open-playstore">
                   <span>Google Play</span>
                   <span>↗</span>
@@ -478,64 +490,73 @@
               </div>
               <div class="privacy-summary-grid">
                 <div class="summary-grid-item">
-                  <span class="summary-label">Student Records</span>
-                  <span class="summary-val highlight-safe">100% Stored on Your Phone</span>
+                  <span class="summary-label">Storage &amp; Backup</span>
+                  <span class="summary-val highlight-safe">Offline SQLite • Pro Supabase Sync</span>
                 </div>
                 <div class="summary-grid-item">
-                  <span class="summary-label">Internet Required</span>
-                  <span class="summary-val highlight-safe">No (Fully Offline Capable)</span>
+                  <span class="summary-label">Account &amp; Sign-In</span>
+                  <span class="summary-val highlight-safe">Email/Password &amp; Google Sign-In</span>
                 </div>
                 <div class="summary-grid-item">
-                  <span class="summary-label">Sensitive Data Shared</span>
-                  <span class="summary-val highlight-safe">None (Zero External Transmission)</span>
+                  <span class="summary-label">Ads (Free Plan Only)</span>
+                  <span class="summary-val highlight-safe">Google AdMob (Non-Personalized)</span>
+                </div>
+                <div class="summary-grid-item">
+                  <span class="summary-label">Account Control</span>
+                  <span class="summary-val highlight-safe">In-App &amp; Email Deletion</span>
                 </div>
               </div>
             </div>
 
             <!-- Content Blocks -->
             <div class="privacy-content-block">
-              <h3>1. Purpose of the Application</h3>
-              <p><strong>My Tuition Fees</strong> is designed as a productivity and organizational assistant for private tutors, coaching institutes, and teachers to track student enrollment, batch timings, tuition fees, monthly payments, and attendance.</p>
-            </div>
-
-            <div class="privacy-content-block">
-              <h3>2. Data Stored Locally on Your Device</h3>
-              <p>When you use My Tuition Fees, you may input information including:</p>
-              <ul>
-                <li>Student names, contact phone numbers, and enrolled batch/subject names.</li>
-                <li>Monthly fee amounts, payment transaction dates, and outstanding balance status.</li>
-                <li>Attendance marks and notes.</li>
-              </ul>
+              <h3>1. Offline-First Storage vs. Cloud Backup</h3>
+              <p><strong>My Tuition Fees</strong> is developed by <strong>Pratap Mondal (Code13Studios)</strong> as an offline-first tuition management app. On the <strong>Free Plan</strong>, batches, students, payments, attendance, timetables, holidays, school exams, homeworks, and classroom exam records remain locally on your device in SQLite. Basic account profile, login credentials, subscription status, and Coin Wallet metadata are stored in <strong>Supabase</strong> so your account works across logins.</p>
+              <p>On an <strong>Active Pro Plan</strong>, core tuition records sync over HTTPS to your isolated Supabase cloud account (protected by Row Level Security). Homework assignments and classroom exam entries are stored locally in SQLite and included in manual JSON backups.</p>
               <div class="privacy-callout-card">
                 <span class="privacy-callout-icon">🔒</span>
                 <div class="privacy-callout-body">
-                  <strong>Strict Local Storage Architecture</strong>
-                  <p>All student lists, fee records, and attendance logs are saved exclusively in your phone's internal application database. Code 13 Studios has no access to your student names, fee amounts, or coaching records. They are never uploaded to our servers.</p>
+                  <strong>We Never Sell Your Data</strong>
+                  <p>We do not sell, rent, or trade your personal information or your students' records to any third party. We do not collect government ID numbers, biometrics, precise GPS location, contacts, SMS inbox, or card numbers on our servers.</p>
                 </div>
               </div>
             </div>
 
             <div class="privacy-content-block">
-              <h3>3. Android Permissions Requested & Why</h3>
+              <h3>2. Third-Party Services &amp; Google AdMob</h3>
+              <ul>
+                <li><strong>Supabase:</strong> Authentication, email verification, subscription checks, and encrypted Pro cloud backup/sync (Row Level Security enforced per user).</li>
+                <li><strong>Google Sign-In / OAuth:</strong> Optional login sharing basic identity details (email, display name, account ID) with Supabase Authentication.</li>
+                <li><strong>Google AdMob (Free Plan Only):</strong> Displays banner ads and optional rewarded video ads in the Coin Wallet using non-personalized ad requests (<code>requestNonPersonalizedAdsOnly: true</code>). AdMob may process IP address (coarse location/language), Android Advertising ID (AAID), device/OS info, ad interactions, and diagnostics. Pro removes all ads.</li>
+              </ul>
+            </div>
+
+            <div class="privacy-content-block">
+              <h3>3. Device Permissions</h3>
               <div class="privacy-table-wrap">
                 <table class="privacy-table">
                   <thead>
                     <tr>
                       <th>Permission</th>
                       <th>Purpose</th>
-                      <th>Required vs Optional</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td><span class="privacy-permission-badge">READ / WRITE STORAGE</span></td>
-                      <td>Allows exporting PDF payment receipts or backup files to your device storage.</td>
-                      <td>Optional (only used when exporting/importing).</td>
+                      <td><span class="privacy-permission-badge">INTERNET / ACCESS_NETWORK_STATE / WAKE_LOCK</span></td>
+                      <td>Account login, email verification, Pro cloud backup/sync, connectivity checks, and loading ads on Free accounts.</td>
                     </tr>
                     <tr>
-                      <td><span class="privacy-permission-badge">POST_NOTIFICATIONS</span></td>
-                      <td>Sends local reminders when student fees are due or unpaid.</td>
-                      <td>Optional (can be toggled in app settings).</td>
+                      <td><span class="privacy-permission-badge">POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM / RECEIVE_BOOT_COMPLETED / VIBRATE</span></td>
+                      <td>Local attendance and tuition class reminders scheduled on your device, including restoring reminders after restart.</td>
+                    </tr>
+                    <tr>
+                      <td><span class="privacy-permission-badge">READ / WRITE EXTERNAL STORAGE</span></td>
+                      <td>Exporting or importing JSON backup files, PDF/image payment receipts, or Student ID cards (applicable Android versions).</td>
+                    </tr>
+                    <tr>
+                      <td><span class="privacy-permission-badge">com.google.android.gms.permission.AD_ID</span></td>
+                      <td>Merged by Google Mobile Ads SDK for ad delivery, measurement, and fraud prevention on Android 13+.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -543,12 +564,37 @@
             </div>
 
             <div class="privacy-content-block">
-              <h3>4. Data Deletion and Backup Control</h3>
-              <p>Because your data resides on your physical phone, you have total control over it:</p>
+              <h3>4. Data Retention &amp; Account Deletion</h3>
               <ul>
-                <li>You can edit or permanently delete individual students or payment logs at any time from within the app.</li>
-                <li>Uninstalling the app or clearing the app storage from Android settings will immediately and permanently wipe all local database files.</li>
+                <li><strong>In-App Deletion (Instant):</strong> Open <em>My Tuition Fees → More → MyAccount → Delete Account</em> to permanently delete your cloud account, profile, synced tuition records, and related server data.</li>
+                <li><strong>Email Request:</strong> Email <a href="mailto:contact.pratap13mondal@gmail.com?subject=Account%20Deletion%20Request%20-%20My%20Tuition%20Fees">contact.pratap13mondal@gmail.com</a> from your registered email with subject <em>"Account Deletion Request - My Tuition Fees"</em> (processed within 30 days).</li>
+                <li><strong>Local SQLite Data:</strong> Clear app storage in Android settings or uninstall the app to permanently remove local records stored on your device.</li>
               </ul>
+            </div>
+
+            <div class="privacy-content-block">
+              <h3>5. Developer &amp; Legal Links</h3>
+              <ul>
+                <li><strong>Developer / Data Contact:</strong> Pratap Mondal (Code13Studios)</li>
+                <li><strong>Email:</strong> <a href="mailto:contact.pratap13mondal@gmail.com">contact.pratap13mondal@gmail.com</a></li>
+                <li><strong>Application ID:</strong> <code>com.pratap.mytuitionfees</code></li>
+                <li><strong>Effective Date:</strong> December 31, 2026</li>
+              </ul>
+            </div>
+
+            <!-- Bottom Cross Link -->
+            <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--color-border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+              <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+                <a href="my-tuition-fees.html" class="btn-privacy-contact" style="display: inline-flex; align-items: center; gap: 8px;">
+                  <span>View Full Standalone Policy Document →</span>
+                </a>
+                <a href="my-tuition-fees-terms-and-conditions.html" class="btn-open-playstore" style="padding: 10px 18px;">
+                  <span>Terms &amp; Conditions →</span>
+                </a>
+              </div>
+              <a href="../section/app-details.html?app=my-tuition-fees" class="btn-open-playstore" style="padding: 10px 18px;">
+                <span>View App Details</span>
+              </a>
             </div>
 
           </div>
