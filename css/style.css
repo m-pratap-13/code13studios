@@ -2076,6 +2076,17 @@ ul, ol {
   display: none;
 }
 
+.btn-privacy-detail.btn-delete-link {
+  background-color: #FEF2F2;
+  color: #DC2626;
+  border-color: #FECACA;
+}
+
+.btn-privacy-detail.btn-delete-link:hover {
+  background-color: #FEE2E2;
+  border-color: #FCA5A5;
+}
+
 /* App Metrics Grid */
 .app-metrics-grid {
   display: grid;
@@ -2517,6 +2528,26 @@ ul, ol {
 .btn-specs-privacy:hover {
   color: var(--color-primary-hover);
   transform: translateX(3px);
+}
+
+.btn-specs-privacy.btn-specs-delete {
+  color: #DC2626;
+}
+
+.btn-specs-privacy.btn-specs-delete:hover {
+  color: #B91C1C;
+}
+
+.btn-open-playstore.btn-delete-pill {
+  background: #FEF2F2;
+  color: #DC2626;
+  border: 1.5px solid #FECACA;
+}
+
+.btn-open-playstore.btn-delete-pill:hover {
+  background: #FEE2E2;
+  border-color: #FCA5A5;
+  color: #B91C1C;
 }
 
 /* ==========================================================================

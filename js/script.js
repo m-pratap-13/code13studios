@@ -57,6 +57,7 @@ const appsData = [
     icon: "assets/apps/my-tuition-fees.png",
     playStore: "https://play.google.com/store/apps/details?id=com.pratap.mytuitionfees",
     termsUrl: "my-tuition-fees-terms-and-conditions.html",
+    deleteAccountUrl: "my-tuition-fees-account-deletion.html",
     dataSafety: "Offline SQLite • Optional Pro Cloud Backup",
     features: [
       "Student Management",
@@ -672,6 +673,7 @@ function populateAppDetails() {
   const playBtnEl = document.getElementById("detail-play-btn");
   const privacyBtnEl = document.getElementById("detail-privacy-btn");
   const termsBtnEl = document.getElementById("detail-terms-btn");
+  const deleteBtnEl = document.getElementById("detail-delete-btn");
 
   if (iconEl) {
     iconEl.src = resolveAssetUrl(app.icon);
@@ -728,6 +730,15 @@ function populateAppDetails() {
       termsBtnEl.hidden = false;
     } else {
       termsBtnEl.hidden = true;
+    }
+  }
+
+  if (deleteBtnEl) {
+    if (app.deleteAccountUrl) {
+      deleteBtnEl.href = resolveTermsUrl(app.deleteAccountUrl);
+      deleteBtnEl.hidden = false;
+    } else {
+      deleteBtnEl.hidden = true;
     }
   }
 
@@ -888,6 +899,16 @@ function populateAppDetails() {
       specTermsLink.hidden = false;
     } else {
       specTermsLink.hidden = true;
+    }
+  }
+
+  const specDeleteLink = document.getElementById("spec-delete-link");
+  if (specDeleteLink) {
+    if (app.deleteAccountUrl) {
+      specDeleteLink.href = resolveTermsUrl(app.deleteAccountUrl);
+      specDeleteLink.hidden = false;
+    } else {
+      specDeleteLink.hidden = true;
     }
   }
 }
